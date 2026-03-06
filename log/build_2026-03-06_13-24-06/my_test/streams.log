@@ -1,0 +1,40 @@
+[0.489s] Invoking command in '/home/neh/ros2_utils_db/calibration_db/my_test': PYTHONPATH=/home/neh/ros2_utils_db/build/my_test/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/neh/ros2_utils_db/install/my_test/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_test build --build-base /home/neh/ros2_utils_db/build/my_test/build install --record /home/neh/ros2_utils_db/build/my_test/install.log --single-version-externally-managed install_data
+[0.663s] running egg_info
+[0.663s] creating ../../build/my_test/my_test.egg-info
+[0.663s] writing ../../build/my_test/my_test.egg-info/PKG-INFO
+[0.663s] writing dependency_links to ../../build/my_test/my_test.egg-info/dependency_links.txt
+[0.663s] writing entry points to ../../build/my_test/my_test.egg-info/entry_points.txt
+[0.663s] writing requirements to ../../build/my_test/my_test.egg-info/requires.txt
+[0.663s] writing top-level names to ../../build/my_test/my_test.egg-info/top_level.txt
+[0.663s] writing manifest file '../../build/my_test/my_test.egg-info/SOURCES.txt'
+[0.664s] reading manifest file '../../build/my_test/my_test.egg-info/SOURCES.txt'
+[0.665s] writing manifest file '../../build/my_test/my_test.egg-info/SOURCES.txt'
+[0.665s] running build
+[0.665s] running build_py
+[0.665s] creating /home/neh/ros2_utils_db/build/my_test/build
+[0.665s] creating /home/neh/ros2_utils_db/build/my_test/build/lib
+[0.665s] creating /home/neh/ros2_utils_db/build/my_test/build/lib/my_test
+[0.665s] copying my_test/db_manager.py -> /home/neh/ros2_utils_db/build/my_test/build/lib/my_test
+[0.665s] copying my_test/hello_db.py -> /home/neh/ros2_utils_db/build/my_test/build/lib/my_test
+[0.665s] copying my_test/__init__.py -> /home/neh/ros2_utils_db/build/my_test/build/lib/my_test
+[0.665s] running install
+[0.665s] running install_lib
+[0.666s] creating /home/neh/ros2_utils_db/install/my_test/lib/python3.10/site-packages/my_test
+[0.666s] copying /home/neh/ros2_utils_db/build/my_test/build/lib/my_test/db_manager.py -> /home/neh/ros2_utils_db/install/my_test/lib/python3.10/site-packages/my_test
+[0.666s] copying /home/neh/ros2_utils_db/build/my_test/build/lib/my_test/hello_db.py -> /home/neh/ros2_utils_db/install/my_test/lib/python3.10/site-packages/my_test
+[0.666s] copying /home/neh/ros2_utils_db/build/my_test/build/lib/my_test/__init__.py -> /home/neh/ros2_utils_db/install/my_test/lib/python3.10/site-packages/my_test
+[0.667s] byte-compiling /home/neh/ros2_utils_db/install/my_test/lib/python3.10/site-packages/my_test/db_manager.py to db_manager.cpython-310.pyc
+[0.667s] byte-compiling /home/neh/ros2_utils_db/install/my_test/lib/python3.10/site-packages/my_test/hello_db.py to hello_db.cpython-310.pyc
+[0.667s] byte-compiling /home/neh/ros2_utils_db/install/my_test/lib/python3.10/site-packages/my_test/__init__.py to __init__.cpython-310.pyc
+[0.667s] running install_data
+[0.667s] creating /home/neh/ros2_utils_db/install/my_test/share/ament_index
+[0.667s] creating /home/neh/ros2_utils_db/install/my_test/share/ament_index/resource_index
+[0.667s] creating /home/neh/ros2_utils_db/install/my_test/share/ament_index/resource_index/packages
+[0.668s] copying resource/my_test -> /home/neh/ros2_utils_db/install/my_test/share/ament_index/resource_index/packages
+[0.668s] copying package.xml -> /home/neh/ros2_utils_db/install/my_test/share/my_test
+[0.668s] running install_egg_info
+[0.669s] Copying ../../build/my_test/my_test.egg-info to /home/neh/ros2_utils_db/install/my_test/lib/python3.10/site-packages/my_test-0.0.0-py3.10.egg-info
+[0.669s] running install_scripts
+[0.684s] Installing hello_db script to /home/neh/ros2_utils_db/install/my_test/lib/my_test
+[0.684s] writing list of installed files to '/home/neh/ros2_utils_db/build/my_test/install.log'
+[0.709s] Invoked command in '/home/neh/ros2_utils_db/calibration_db/my_test' returned '0': PYTHONPATH=/home/neh/ros2_utils_db/build/my_test/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/neh/ros2_utils_db/install/my_test/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_test build --build-base /home/neh/ros2_utils_db/build/my_test/build install --record /home/neh/ros2_utils_db/build/my_test/install.log --single-version-externally-managed install_data

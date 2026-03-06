@@ -1,0 +1,99 @@
+IMPORT sqlite3
+IMPORT yaml
+
+
+CLASS CalibrationDB
+
+    FUNCTION __init__(config_file)
+
+        OPEN yaml config file
+
+        READ project name
+
+        READ frame_id
+            IF frame_id not present
+                set frame_id = NULL
+
+        READ database path
+
+        CONNECT to sqlite database
+
+        CREATE cursor
+
+        CALL init_database()
+
+
+
+    FUNCTION init_database()
+
+        EXECUTE SQL
+
+            CREATE TABLE IF NOT EXISTS calibration_history
+
+            FIELDS
+                id
+                project
+                frame_id
+                param_name
+                value
+                created_at
+
+        COMMIT changes
+
+
+
+    FUNCTION declare_parameter_in_db(param_name, default_value)
+
+        IF frame_id exists
+
+            SELECT last value
+            WHERE project = current project
+            AND frame_id = current frame
+            AND param_name = parameter
+
+        ELSE
+
+            SELECT last value
+            WHERE project = current project
+            AND frame_id IS NULL
+            AND param_name = parameter
+
+
+        IF result exists
+
+            RETURN stored value
+
+        ELSE
+
+            INSERT default_value into database
+
+            RETURN default_value
+
+
+
+    FUNCTION update_param(param_name, value)
+
+        INSERT new row into calibration_history
+
+            project
+            frame_id
+            param_name
+            value
+
+        COMMIT changes
+
+
+
+    FUNCTION load_params()
+
+        IF frame_id exists
+
+            SELECT param_name,value
+            WHERE project AND frame_id
+
+        ELSE
+
+            SELECT param_name,value
+            WHERE project AND frame_id IS NULL
+
+        RETURN parameter list

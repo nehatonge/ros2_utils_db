@@ -1,0 +1,56 @@
+IMPORT ROS libraries
+IMPORT CalibrationDB
+
+
+CLASS HelloDBNode EXTENDS Node
+
+
+    FUNCTION __init__()
+
+        CREATE ROS node
+
+        CREATE database manager object
+            pass config.yaml path
+
+
+        DECLARE ROS parameters
+
+            greeting = "Hello"
+            period = 1.0
+
+
+        REGISTER parameters into database
+
+            greeting_value =
+                db.declare_parameter_in_db("greeting","Hello")
+
+
+        SET parameter value
+            greeting = greeting_value
+
+
+        CREATE timer
+            interval = 1 second
+
+
+        REGISTER parameter change callback
+
+
+
+    FUNCTION timer_callback()
+
+        READ greeting parameter
+
+        PRINT greeting message
+
+
+
+    FUNCTION _on_parameters_set(params)
+
+        FOR each parameter changed
+
+            IF parameter is greeting
+
+                UPDATE database with new value
+
+        RETURN success
